@@ -1,0 +1,14 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+body{@apply bg-slate-50 text-navy-900 font-sans antialiased}
+.btn{@apply inline-flex items-center justify-center gap-2 rounded-xl px-4 py-2.5 text-sm font-semibold transition active:scale-95 disabled:opacity-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-volt}
+.btn-p{@apply btn bg-gradient-to-r from-royal to-volt text-white hover:brightness-110}
+.btn-o{@apply btn border border-slate-300 bg-white hover:bg-slate-100}
+.inp{@apply w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm outline-none focus:border-volt focus:ring-2 focus:ring-volt/20}
+.card{@apply rounded-2xl border border-slate-200 bg-white p-4}
+.sk{@apply animate-pulse rounded-xl bg-slate-200}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+.hero{background:linear-gradient(120deg,#0b1230,#1a2760,#5b2fd6,#2f6bff);background-size:300% 300%;animation:drift 16s ease infinite}
+@keyframes drift{0%,100%{background-position:0 50%}50%{background-position:100% 50%}}
+.pc{transition:transform .2s,box-shadow .2s}.pc:hover{transform:translateY(-3px);box-shadow:0 14px 30px -14px rgba(47,107,255,.45)}
+.page{animation:pg .3s ease both}@keyframes pg{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
